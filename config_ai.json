@@ -1,0 +1,8 @@
+{
+    "productos": ["Laptop", "Monitor", "Teclado", "Mouse", "Webcam"],
+    "regiones": ["Norte", "Sur", "Este", "Oeste", "Centro"],
+    "clientes": ["Cliente_1", "Cliente_2", "Cliente_3", "Cliente_4", "Cliente_5", "Cliente_6", "Cliente_7", "Cliente_8", "Cliente_9", "Cliente_10", "Cliente_11", "Cliente_12", "Cliente_13", "Cliente_14", "Cliente_15", "Cliente_16", "Cliente_17", "Cliente_18", "Cliente_19", "Cliente_20"],
+    "ruta_archivo": "C:\\PowerBI_Automatizacion\\Datos_Automatizados_PB.xlsx",
+    "num_filas": 100,
+    "deepseek_api_key": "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"
+}
